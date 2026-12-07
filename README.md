@@ -126,8 +126,9 @@ A soil that conducts heat better removes heat from the cable faster, so temperat
 
 ---
 
-## 5. Data availability
-This repository contains the datasets only. The simulation and model code is not included in this release and will be made available upon reasonable request.
+## 5. Data and Code availability
+The FEM-generated datasets used in this study are publicly available at [GitHub link].
+The source code is not publicly released at this stage but the network architecture, training procedure, hyperparameters and evaluation protocol are fully described in Section II, enabling the results to be reproduced from the provided datasets.
 
 ## 6. Limitations
 
